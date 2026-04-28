@@ -1,0 +1,47 @@
+# ❌ NÃO versionar
+world/
+saves/
+logs/
+crash-reports/
+backup/
+debug/
+local/
+
+# arquivos temporários
+*.log
+*.tmp
+*.dat
+*.rar
+
+# client-specific
+options.txt
+servers.dat
+servers.dat_old
+user-prefs.json
+
+# journey map cache
+journeymap/data/
+
+# mixin/debug
+.mixin.out/
+
+# downloads/cache
+downloads/
+
+
+# JourneyMap (NÃO versionar nada disso)
+journeymap/
+
+# arquivos do launcher
+minecraftinstance.json
+.patchouli/
+patchouli_data.json
+.curseclient
+
+# assets gigantes
+*.png
+*.json (cuidado, só os do config ficam)
+
+# segurança extra
+**/data/
+**/icon/
