@@ -1,0 +1,5 @@
+/tp Udsu_
+/spark tps
+/sparkc tps
+/sparkc profiler
+/sparkc profiler start
